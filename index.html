@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>게임 다섯 개</title>
+<meta name="description" content="설치 없이 바로 하는 게임 다섯 개">
+<meta name="theme-color" content="#0b0d14">
+<meta property="og:type" content="website"><meta property="og:title" content="게임 다섯 개"><meta property="og:description" content="설치 없이 눌러서 바로 해요. 휴대폰과 컴퓨터 모두 돼요."><meta property="og:url" content="https://melodysdreamj.github.io/games/"><meta property="og:image" content="https://melodysdreamj.github.io/games/pictures/all-chat.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2030'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23ffcf5a'/%3E%3C/svg%3E">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { background: #0b0d14; color: #f2f3f7; font-family: "Apple SD Gothic Neo", Pretendard, "Malgun Gothic", "Noto Sans KR", sans-serif; word-break: keep-all; -webkit-tap-highlight-color: transparent;
+  padding: max(28px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(36px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+main { max-width: 1120px; margin: 0 auto; }
+h1 { font-size: clamp(28px, 6vw, 44px); line-height: 1.2; letter-spacing: -.02em; }
+.lead { margin: 10px 0 24px; color: #aab0c2; font-size: 16px; line-height: 1.6; }
+.games { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.game { position: relative; display: block; border-radius: 16px; overflow: hidden; color: inherit; text-decoration: none; background: #151926; aspect-ratio: 16 / 9; }
+.game:first-child { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+.game img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.game::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, #080a11f2 6%, #080a11a8 34%, #080a1100 66%); }
+.words { position: absolute; z-index: 1; left: 18px; right: 116px; bottom: 16px; display: grid; gap: 4px; }
+.kind { color: var(--tint); font-size: 14px; font-weight: 700; }
+.kind em { font-style: normal; font-weight: 600; font-size: 12px; color: #dfe3ee; background: #ffffff26; border-radius: 6px; padding: 2px 7px; margin-left: 8px; }
+.game strong { font-size: 24px; line-height: 1.2; letter-spacing: -.01em; }
+.text { color: #d3d7e3; font-size: 14px; line-height: 1.45; }
+.go { position: absolute; z-index: 1; right: 16px; bottom: 16px; min-width: 84px; padding: 9px 14px; border-radius: 12px; background: var(--tint); color: #14161d; font-weight: 800; font-size: 16px; text-align: center; line-height: 1.25; }
+.go small { display: block; font-size: 12px; font-weight: 600; }
+.game:focus-visible { outline: 3px solid var(--tint); outline-offset: 3px; }
+@media (hover: hover) { .game:hover img { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .game img { transition: none; } }
+@media (max-width: 720px) { .games { grid-template-columns: minmax(0, 1fr); gap: 14px; } .game, .game:first-child { grid-column: auto; aspect-ratio: 4 / 3; } }
+.note { margin-top: 24px; color: #aab0c2; font-size: 14px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<main>
+  <h1>게임 다섯 개</h1>
+  <p class="lead">설치 없이 눌러서 바로 해요. 소리를 켜면 더 재밌어요.</p>
+  <div class="games">
+    <a class="game" href="car/" style="--tint:#c1ff17">
+      <img src="pictures/car.webp" width="1280" height="720" alt="벡트레일 게임 화면">
+      <span class="words">
+        <span class="kind">자동차 레이싱<em>만드는 중</em></span>
+        <strong>벡트레일</strong>
+        <span class="text">비 오는 네온 도시부터 우주 궤도까지 달려요</span>
+      </span>
+      <span class="go">시작<small>15MB</small></span>
+    </a>
+    <a class="game" href="plane/" style="--tint:#ffb51f">
+      <img src="pictures/plane.webp" width="1280" height="720" alt="에어볼티스 게임 화면" loading="lazy">
+      <span class="words">
+        <span class="kind">비행기 슈팅</span>
+        <strong>에어볼티스</strong>
+        <span class="text">쏟아지는 탄막을 뚫고 보스를 잡아요</span>
+      </span>
+      <span class="go">시작<small>14MB</small></span>
+    </a>
+    <a class="game" href="wolha/" style="--tint:#e7c68b">
+      <img src="pictures/wolha.webp" width="1280" height="720" alt="월하난무 게임 화면" loading="lazy">
+      <span class="words">
+        <span class="kind">요괴 사냥 액션</span>
+        <strong>월하난무</strong>
+        <span class="text">무기를 조합하며 몰려오는 요괴를 베어요</span>
+      </span>
+      <span class="go">시작<small>12MB</small></span>
+    </a>
+    <a class="game" href="snake/" style="--tint:#5fe0a8">
+      <img src="pictures/snake.webp" width="1280" height="720" alt="스네이크 게임 화면" loading="lazy">
+      <span class="words">
+        <span class="kind">뱀 키우기</span>
+        <strong>스네이크</strong>
+        <span class="text">먹고 자라고 진화하며 끝까지 버텨요</span>
+      </span>
+      <span class="go">시작<small>4MB</small></span>
+    </a>
+    <a class="game" href="starlight/" style="--tint:#ffcf5a">
+      <img src="pictures/starlight.webp" width="1280" height="720" alt="별빛 졸업시험 게임 화면" loading="lazy">
+      <span class="words">
+        <span class="kind">마법 조합 액션<em>만드는 중</em></span>
+        <strong>별빛 졸업시험</strong>
+        <span class="text">열두 가지 마법을 섞어 밤의 묘지를 통과해요</span>
+      </span>
+      <span class="go">시작<small>29MB</small></span>
+    </a>
+  </div>
+  <p class="note">처음 열 때 버튼에 적힌 만큼 데이터를 받아요. 휴대폰이면 와이파이에서 여는 게 좋아요.<br>카카오톡 안에서 잘 안 열리면 사파리나 크롬으로 열어 주세요.</p>
+</main>
+</body>
+</html>
